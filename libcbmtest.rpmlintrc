@@ -1,0 +1,4 @@
+Filters = [
+  "spelling-error \\('gdb'",
+  "spelling-error \\('von'",
+]

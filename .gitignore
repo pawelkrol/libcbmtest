@@ -1,0 +1,8 @@
+*.d
+*.o
+libcbmtest.so
+libcbmtest.so.*
+libcbmtestD.so
+libcbmtestD.so.*
+build/
+rpmbuild/
